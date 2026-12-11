@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday Sanjida! 🎂</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;600;700&family=Pacifico&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="celebrationCanvas"></canvas>
+  <div class="balloons" id="balloons"></div>
+
+  <main class="card">
+    <div class="badge">১২ ডিসেম্বর • শুভ জন্মদিন</div>
+    <div class="cake" aria-hidden="true">🎂</div>
+    <h1 class="title">Happy Birthday, <span>Sanjida</span>!</h1>
+    <p class="subtitle" id="typedMessage"></p>
+
+    <div class="wish-box">
+      <p>
+        তোমার প্রতিটি দিন কাটুক আনন্দে, হাসিতে আর সাফল্যে। নতুন বছর তোমার জীবনে নিয়ে আসুক অসীম শান্তি ও সুন্দর সব মুহূর্ত। শুভ জন্মদিন sanjida! ✨🎈
+      </p>
+    </div>
+
+    <div class="actions">
+      <button id="celebrateBtn" class="btn primary">🎉 আরও কনফেত্তি ছড়াও</button>
+      <button id="musicBtn" class="btn secondary">🎵 মিউজিক চালু করো</button>
+    </div>
+
+    <audio id="bgMusic" loop>
+      <source src="music.mp3" type="audio/mpeg" />
+    </audio>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
